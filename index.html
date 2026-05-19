@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style/style.css">
+</head>
+
+<body>
+    <div class="container">
+        <header>
+            <h1>
+                🌍Explorer Log
+            </h1>
+            <p>Registre suas aventuras!</p>
+        </header>
+
+        <div class="form-card">
+            <input type="text" id="ipt-url" placeholder="URL da Imagem">
+            <input type="text" id="ipt-legenda" placeholder="Onde você estava?">
+            <div class="row">
+                <input type="number" id="ipt-lat" placeholder="Latitude">
+                <input type="number" id="ipt-lon" placeholder="Longitude">
+            </div>
+
+            <button id="btn-gps" style="margin-bottom: 15px; background-color: #1d4ed8; color: white;">📍Localização
+                Atual</button>
+
+            <button id="btn-adicionar">Adicionar ao Mural</button>
+        </div>
+        <div id="galeria" class="grid-galeria">
+        </div>
+    </div>
+
+    <div class="app">
+        <video id="webcam" autoplay playsinline></video>
+        <canvas id="canvas" style="display: none;"></canvas>
+
+        <div class="controles">
+            <input type="text" id="legenda" placeholder="Digite uma legenda...">
+            <button id="btn-capturar">📸 Tirar Foto e Localizar</button>
+        </div>
+        <div id="galeria-container"></div>
+    </div>
+    <script src="script/script.js"></script>
+</body>
+
+</html>
